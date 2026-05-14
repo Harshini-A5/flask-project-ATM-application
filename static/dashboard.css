@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f7fb;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.dashboard-container {
+  width: 100%;
+  max-width: 1000px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.topbar {
+  background-color: #0b5ed7;
+  color: white;
+  text-align: center;
+  padding: 25px 20px;
+  position: relative;
+}
+
+.topbar h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.topbar p {
+  font-size: 16px;
+}
+
+.logout-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  text-decoration: none;
+  background-color: white;
+  color: #0b5ed7;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background-color: #e6eeff;
+}
+
+.dashboard-main {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.left-section,
+.right-section {
+  flex: 1;
+}
+
+.card {
+  background-color: #f9fafc;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #333333;
+}
+
+.amount {
+  font-size: 32px;
+  color: #0b5ed7;
+  font-weight: bold;
+}
+
+.action-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.action-buttons button {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background-color: #0b5ed7;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.action-buttons button:hover {
+  background-color: #094db1;
+}
+
+.transaction-card ul {
+  list-style: none;
+}
+
+.transaction-card ul li {
+  padding: 12px 0;
+  border-bottom: 1px solid #dddddd;
+  color: #444444;
+}
+
+.details-card p {
+  margin-bottom: 10px;
+  color: #444444;
+  font-size: 16px;
+}
+
+.footer {
+  background-color: #f1f1f1;
+  text-align: center;
+  padding: 15px;
+  color: #666666;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .dashboard-main {
+    flex-direction: column;
+  }
+
+  .action-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar h1 {
+    font-size: 24px;
+  }
+
+  .amount {
+    font-size: 28px;
+  }
+
+  .logout-btn {
+    position: static;
+    display: inline-block;
+    margin-top: 10px;
+  }
+}

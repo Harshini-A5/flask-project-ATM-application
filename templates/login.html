@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+        }
+
+        .login-container{
+            width: 300px;
+            margin: 100px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        input{
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button{
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <h1>LOGIN</h1>
+        <h1>Acoount verification method</h1>
+        <form method="POST">
+
+            <input type="text" name="username" placeholder="Enter Username" required>
+
+            <input type="password" name="userpassword" placeholder="Enter Password" required>
+            
+            <input type="text" name="userpinno" placeholder="Enter pinnumber required">
+
+            <button type="submit">Login</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
